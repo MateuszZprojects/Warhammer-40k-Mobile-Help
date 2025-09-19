@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity"
+    android:background="@drawable/main_header_selector">
+
+    <FrameLayout
+        android:id="@+id/frame_round"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#80919191">
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/frame_time"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#99919191">
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/frame_score"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#B3919191">
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/frame_save"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#CC919191">
+    </FrameLayout>
+
+
+</LinearLayout>

@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="250dp"
+    android:orientation="vertical"
+    android:gravity="center">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/buttonPlayer1"
+            android:backgroundTint="#87868c"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:textAlignment="center"
+            android:text="Player 1" />
+
+        <Button
+            android:id="@+id/buttonEdit"
+            android:backgroundTint="#87868c"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:textAlignment="center"
+            android:text="Edit" />
+
+        <Button
+            android:id="@+id/buttonPlayer2"
+            android:backgroundTint="#87868c"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:textAlignment="center"
+            android:text="Player 2" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/editTextPlayer1"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:textAlignment="center"
+            android:focusable="false"
+            android:focusableInTouchMode="false"
+            android:text="" />
+
+        <TextView
+            android:id="@+id/textViewRound"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:textAlignment="center"
+            android:text=" " />
+
+        <EditText
+            android:id="@+id/editTextPlayer2"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:textAlignment="center"
+            android:focusable="false"
+            android:focusableInTouchMode="false"
+            android:text="" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        >
+
+        <TextView
+            android:id="@+id/textViewPoints1"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:textAlignment="center"
+            android:text="0" />
+
+        <TextView
+            android:id="@+id/textView6"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:textAlignment="center"
+            android:text="Points" />
+
+        <TextView
+            android:id="@+id/textViewPoints2"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:textAlignment="center"
+            android:text="0" />
+    </LinearLayout>
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center">
+        <Button
+            android:id="@+id/buttonGIVE5"
+            android:backgroundTint="#87868c"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+5" />
+        <Button
+            android:id="@+id/buttonGIVE10"
+            android:backgroundTint="#87868c"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+10" />
+        <Button
+            android:id="@+id/buttonGIVE15"
+            android:backgroundTint="#87868c"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+15" />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center">
+        <Button
+            android:id="@+id/buttonTAKE5"
+            android:backgroundTint="#87868c"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="-5" />
+        <Button
+            android:id="@+id/buttonTAKE10"
+            android:backgroundTint="#87868c"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="-10" />
+        <Button
+            android:id="@+id/buttonTAKE15"
+            android:backgroundTint="#87868c"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="-15" />
+    </LinearLayout>
+</LinearLayout>
